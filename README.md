@@ -32,3 +32,11 @@ Ensure both .nii files are in the same folder in your current working directory.
 - `matplotlib`
 - `glob`
 - `pathlib`
+### Reviewer comments:
+### 👍 I like how clearly you described the overall workflow of the code,
+### including the required data and packages.
+### 🔧 For the step "Create file paths for the anatomical and uniformity files":
+### Instead of printing the results of `Path.exists()`, it would be more robust
+### to raise an informative error if a file is missing (e.g., using `FileNotFoundError`).
+### This would make debugging easier and prevent the script from silently continuing
+### when required input files are not found.
