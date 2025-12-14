@@ -33,4 +33,5 @@ Ensure both .nii files are in the same folder in your current working directory.
 - `glob`
 - `pathlib`
 # Reviewer comments:
-# 👍 I like how clearly you organized the preprocessing steps.
+# 👍 I like how clearly you described the overall workflow of the code,
+# including the required data and packages.
