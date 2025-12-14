@@ -32,3 +32,5 @@ Ensure both .nii files are in the same folder in your current working directory.
 - `matplotlib`
 - `glob`
 - `pathlib`
+# Reviewer comments:
+# 👍 I like how clearly you organized the preprocessing steps.
